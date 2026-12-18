@@ -1,0 +1,6 @@
+Purification vs bilinear form: 64 spurious conjugations rejected: 64
+Local instruments including singular parents and zero children: 45
+Diagonal certificate incl. zero probabilities: 108
+Direct cut spectra for Eq. (39), grid step 1/8: 165
+Asymmetric classical cost 1.734287873; Lee et al. upper at zero 1.954434003, exact 1
+Uniform sign-register and Bell padding equalities: 800
